@@ -1,0 +1,17 @@
+{
+ "name": "semib_crmatch",
+ "group": "B5",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.9004,
+ "chance": 0.8792,
+ "first10_loss": 1.83394,
+ "last10_loss": 0.21672,
+ "gpu_h": 0.045,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 12:37",
+ "notes": "CR-Match (Fan et al. 2023): FixMatch + rotation prediction head on unlabelled crops + feature-level consistency (cosine between projected weak / strong features, weight 1); 4000 steps; seed 777"
+}
